@@ -220,25 +220,25 @@ am__libcurl_la_SOURCES_DIST = altsvc.c amigaos.c api.c bufq.c bufref.c \
 	cf-h1-proxy.c cf-h2-proxy.c cf-haproxy.c cf-https-connect.c \
 	cf-ip-happy.c cf-recvbuf.c cf-setup.c cf-socket.c cfilters.c \
 	conncache.c connect.c content_encoding.c cookie.c creds.c \
-	cshutdn.c curl_addrinfo.c curl_fnmatch.c curl_fopen.c \
-	curl_get_line.c curl_gethostname.c curl_gssapi.c \
-	curl_memrchr.c curl_range.c curl_refcount.c curl_sasl.c \
-	curl_sha512_256.c curl_share.c curl_sspi.c curl_threads.c \
-	curl_trc.c cw-out.c cw-pause.c dict.c dynhds.c easy.c \
-	easygetopt.c easyoptions.c escape.c fake_addrinfo.c file.c \
-	fileinfo.c formdata.c frzn_strs.c ftp.c ftplistparser.c \
+	cshutdn.c curl_addrinfo.c curl_endian.c curl_fnmatch.c \
+	curl_fopen.c curl_get_line.c curl_gethostname.c curl_gssapi.c \
+	curl_memrchr.c curl_ntlm_core.c curl_range.c curl_refcount.c \
+	curl_sasl.c curl_sha512_256.c curl_share.c curl_sspi.c \
+	curl_threads.c curl_trc.c cw-out.c cw-pause.c dict.c dynhds.c \
+	easy.c easygetopt.c easyoptions.c escape.c fake_addrinfo.c \
+	file.c fileinfo.c formdata.c frzn_strs.c ftp.c ftplistparser.c \
 	getenv.c getinfo.c gopher.c hash.c headers.c hmac.c hsts.c \
 	http.c http1.c http2.c http_aws_sigv4.c http_httpsig.c \
 	curl_ed25519.c http_chunks.c http_digest.c http_negotiate.c \
-	http_proxy.c idn.c if2ip.c imap.c ldap.c llist.c macos.c md5.c \
-	memdebug.c mime.c mprintf.c mqtt.c multi.c multi_ev.c \
+	http_proxy.c idn.c if2ip.c imap.c ldap.c llist.c macos.c md4.c \
+	md5.c memdebug.c mime.c mprintf.c mqtt.c multi.c multi_ev.c \
 	multi_ntfy.c netrc.c ngh2_shim.c openldap.c parsedate.c peer.c \
 	pingpong.c pop3.c progress.c protocol.c proxy.c psl.c \
 	ptrarray.c rand.c ratelimit.c request.c rtsp.c select.c \
-	sendf.c setopt.c sha256.c slist.c smtp.c socketpair.c socks.c \
-	socks_gssapi.c socks_sspi.c splay.c strcase.c strequal.c \
-	strerror.c telnet.c tftp.c thrdpool.c thrdqueue.c transfer.c \
-	u8_strset.c u32_ptrset.c uint-bset.c uint-spbset.c \
+	sendf.c setopt.c sha256.c slist.c smb.c smtp.c socketpair.c \
+	socks.c socks_gssapi.c socks_sspi.c splay.c strcase.c \
+	strequal.c strerror.c telnet.c tftp.c thrdpool.c thrdqueue.c \
+	transfer.c u8_strset.c u32_ptrset.c uint-bset.c uint-spbset.c \
 	uint-table.c url.c urlapi.c version.c ws.c vauth/cleartext.c \
 	vauth/cram.c vauth/digest.c vauth/digest_sspi.c vauth/gsasl.c \
 	vauth/krb5_gssapi.c vauth/krb5_sspi.c vauth/oauth2.c \
@@ -264,39 +264,39 @@ am__libcurl_la_SOURCES_DIST = altsvc.c amigaos.c api.c bufq.c bufref.c \
 	cf-h1-proxy.h cf-h2-proxy.h cf-haproxy.h cf-https-connect.h \
 	cf-ip-happy.h cf-recvbuf.h cf-setup.h cf-socket.h cfilters.h \
 	conncache.h cshutdn.h connect.h content_encoding.h cookie.h \
-	creds.h curl_addrinfo.h curl_ctype.h curl_fnmatch.h \
-	curl_fopen.h curl_get_line.h curl_gethostname.h curl_gssapi.h \
-	curl_hmac.h curl_ldap.h curl_md5.h curl_memrchr.h \
-	curl_printf.h curl_range.h curl_refcount.h curl_sasl.h \
-	curl_setup.h curl_sha256.h curl_sha512_256.h curl_share.h \
-	curl_sspi.h curl_threads.h curl_trc.h cw-out.h cw-pause.h \
-	dict.h dynhds.h easy_lock.h easyif.h easyoptions.h escape.h \
-	fake_addrinfo.h file.h fileinfo.h formdata.h frzn_strs.h ftp.h \
-	ftp-int.h ftplistparser.h functypes.h getinfo.h gopher.h \
-	hash.h headers.h hsts.h http.h http1.h http2.h \
-	http_aws_sigv4.h http_httpsig.h curl_ed25519.h http_chunks.h \
-	http_digest.h http_negotiate.h http_proxy.h idn.h if2ip.h \
-	imap.h llist.h macos.h mime.h mqtt.h multihandle.h multi_ev.h \
-	multi_ntfy.h multiif.h netrc.h ngh2_shim.h parsedate.h peer.h \
-	pingpong.h pop3.h progress.h protocol.h proxy.h psl.h \
-	ptrarray.h rand.h ratelimit.h request.h rtsp.h select.h \
-	sendf.h setopt.h setup-os400.h setup-vms.h setup-win32.h \
-	sigpipe.h slist.h smtp.h sockaddr.h socketpair.h socks.h \
-	splay.h strcase.h strerror.h telnet.h tftp.h thrdpool.h \
-	thrdqueue.h transfer.h u8_strset.h u32_ptrset.h uint-bset.h \
-	uint-spbset.h uint-table.h url.h urlapi-int.h urldata.h ws.h \
-	vauth/digest.h vauth/vauth.h vdns/asyn.h vdns/cf-dns.h \
-	vdns/dnscache.h vdns/doh.h vdns/hostip.h vdns/httpsrr.h \
-	vtls/apple.h vtls/cipher_suite.h vtls/gtls.h vtls/hostcheck.h \
-	vtls/keylog.h vtls/mbedtls.h vtls/openssl.h vtls/rustls.h \
-	vtls/schannel.h vtls/schannel_int.h vtls/vtls.h \
-	vtls/vtls_config.h vtls/vtls_int.h vtls/vtls_scache.h \
-	vtls/vtls_spack.h vtls/wolfssl.h vtls/x509asn1.h \
-	vquic/capsule.h vquic/cf-capsule.h vquic/cf-ngtcp2.h \
-	vquic/cf-ngtcp2-cmn.h vquic/cf-ngtcp2-proxy.h \
-	vquic/cf-quiche.h vquic/ngtcp2_shim.h vquic/vquic.h \
-	vquic/vquic_int.h vquic/vquic-tls.h vssh/vssh.h vssh/ssh.h \
-	curlx/base64.h curlx/basename.h curlx/dynbuf.h \
+	creds.h curl_addrinfo.h curl_ctype.h curl_endian.h \
+	curl_fnmatch.h curl_fopen.h curl_get_line.h curl_gethostname.h \
+	curl_gssapi.h curl_hmac.h curl_ldap.h curl_md4.h curl_md5.h \
+	curl_memrchr.h curl_ntlm_core.h curl_printf.h curl_range.h \
+	curl_refcount.h curl_sasl.h curl_setup.h curl_sha256.h \
+	curl_sha512_256.h curl_share.h curl_sspi.h curl_threads.h \
+	curl_trc.h cw-out.h cw-pause.h dict.h dynhds.h easy_lock.h \
+	easyif.h easyoptions.h escape.h fake_addrinfo.h file.h \
+	fileinfo.h formdata.h frzn_strs.h ftp.h ftp-int.h \
+	ftplistparser.h functypes.h getinfo.h gopher.h hash.h \
+	headers.h hsts.h http.h http1.h http2.h http_aws_sigv4.h \
+	http_httpsig.h curl_ed25519.h http_chunks.h http_digest.h \
+	http_negotiate.h http_proxy.h idn.h if2ip.h imap.h llist.h \
+	macos.h mime.h mqtt.h multihandle.h multi_ev.h multi_ntfy.h \
+	multiif.h netrc.h ngh2_shim.h parsedate.h peer.h pingpong.h \
+	pop3.h progress.h protocol.h proxy.h psl.h ptrarray.h rand.h \
+	ratelimit.h request.h rtsp.h select.h sendf.h setopt.h \
+	setup-os400.h setup-vms.h setup-win32.h sigpipe.h slist.h \
+	smb.h smtp.h sockaddr.h socketpair.h socks.h splay.h strcase.h \
+	strerror.h telnet.h tftp.h thrdpool.h thrdqueue.h transfer.h \
+	u8_strset.h u32_ptrset.h uint-bset.h uint-spbset.h \
+	uint-table.h url.h urlapi-int.h urldata.h ws.h vauth/digest.h \
+	vauth/vauth.h vdns/asyn.h vdns/cf-dns.h vdns/dnscache.h \
+	vdns/doh.h vdns/hostip.h vdns/httpsrr.h vtls/apple.h \
+	vtls/cipher_suite.h vtls/gtls.h vtls/hostcheck.h vtls/keylog.h \
+	vtls/mbedtls.h vtls/openssl.h vtls/rustls.h vtls/schannel.h \
+	vtls/schannel_int.h vtls/vtls.h vtls/vtls_config.h \
+	vtls/vtls_int.h vtls/vtls_scache.h vtls/vtls_spack.h \
+	vtls/wolfssl.h vtls/x509asn1.h vquic/capsule.h \
+	vquic/cf-capsule.h vquic/cf-ngtcp2.h vquic/cf-ngtcp2-cmn.h \
+	vquic/cf-ngtcp2-proxy.h vquic/cf-quiche.h vquic/ngtcp2_shim.h \
+	vquic/vquic.h vquic/vquic_int.h vquic/vquic-tls.h vssh/vssh.h \
+	vssh/ssh.h curlx/base64.h curlx/basename.h curlx/dynbuf.h \
 	curlx/win32-fopen.h curlx/inet_ntop.h curlx/inet_pton.h \
 	curlx/multibyte.h curlx/nonblock.h curlx/snprintf.h \
 	curlx/strcopy.h curlx/strdup.h curlx/strerr.h curlx/strparse.h \
@@ -311,10 +311,11 @@ am__objects_1 = libcurl_la-altsvc.lo libcurl_la-amigaos.lo \
 	libcurl_la-cfilters.lo libcurl_la-conncache.lo \
 	libcurl_la-connect.lo libcurl_la-content_encoding.lo \
 	libcurl_la-cookie.lo libcurl_la-creds.lo libcurl_la-cshutdn.lo \
-	libcurl_la-curl_addrinfo.lo libcurl_la-curl_fnmatch.lo \
-	libcurl_la-curl_fopen.lo libcurl_la-curl_get_line.lo \
-	libcurl_la-curl_gethostname.lo libcurl_la-curl_gssapi.lo \
-	libcurl_la-curl_memrchr.lo libcurl_la-curl_range.lo \
+	libcurl_la-curl_addrinfo.lo libcurl_la-curl_endian.lo \
+	libcurl_la-curl_fnmatch.lo libcurl_la-curl_fopen.lo \
+	libcurl_la-curl_get_line.lo libcurl_la-curl_gethostname.lo \
+	libcurl_la-curl_gssapi.lo libcurl_la-curl_memrchr.lo \
+	libcurl_la-curl_ntlm_core.lo libcurl_la-curl_range.lo \
 	libcurl_la-curl_refcount.lo libcurl_la-curl_sasl.lo \
 	libcurl_la-curl_sha512_256.lo libcurl_la-curl_share.lo \
 	libcurl_la-curl_sspi.lo libcurl_la-curl_threads.lo \
@@ -334,19 +335,19 @@ am__objects_1 = libcurl_la-altsvc.lo libcurl_la-amigaos.lo \
 	libcurl_la-http_digest.lo libcurl_la-http_negotiate.lo \
 	libcurl_la-http_proxy.lo libcurl_la-idn.lo libcurl_la-if2ip.lo \
 	libcurl_la-imap.lo libcurl_la-ldap.lo libcurl_la-llist.lo \
-	libcurl_la-macos.lo libcurl_la-md5.lo libcurl_la-memdebug.lo \
-	libcurl_la-mime.lo libcurl_la-mprintf.lo libcurl_la-mqtt.lo \
-	libcurl_la-multi.lo libcurl_la-multi_ev.lo \
-	libcurl_la-multi_ntfy.lo libcurl_la-netrc.lo \
-	libcurl_la-ngh2_shim.lo libcurl_la-openldap.lo \
-	libcurl_la-parsedate.lo libcurl_la-peer.lo \
-	libcurl_la-pingpong.lo libcurl_la-pop3.lo \
+	libcurl_la-macos.lo libcurl_la-md4.lo libcurl_la-md5.lo \
+	libcurl_la-memdebug.lo libcurl_la-mime.lo \
+	libcurl_la-mprintf.lo libcurl_la-mqtt.lo libcurl_la-multi.lo \
+	libcurl_la-multi_ev.lo libcurl_la-multi_ntfy.lo \
+	libcurl_la-netrc.lo libcurl_la-ngh2_shim.lo \
+	libcurl_la-openldap.lo libcurl_la-parsedate.lo \
+	libcurl_la-peer.lo libcurl_la-pingpong.lo libcurl_la-pop3.lo \
 	libcurl_la-progress.lo libcurl_la-protocol.lo \
 	libcurl_la-proxy.lo libcurl_la-psl.lo libcurl_la-ptrarray.lo \
 	libcurl_la-rand.lo libcurl_la-ratelimit.lo \
 	libcurl_la-request.lo libcurl_la-rtsp.lo libcurl_la-select.lo \
 	libcurl_la-sendf.lo libcurl_la-setopt.lo libcurl_la-sha256.lo \
-	libcurl_la-slist.lo libcurl_la-smtp.lo \
+	libcurl_la-slist.lo libcurl_la-smb.lo libcurl_la-smtp.lo \
 	libcurl_la-socketpair.lo libcurl_la-socks.lo \
 	libcurl_la-socks_gssapi.lo libcurl_la-socks_sspi.lo \
 	libcurl_la-splay.lo libcurl_la-strcase.lo \
@@ -427,24 +428,25 @@ am__libcurlu_la_SOURCES_DIST = altsvc.c amigaos.c api.c bufq.c \
 	cf-https-connect.c cf-ip-happy.c cf-recvbuf.c cf-setup.c \
 	cf-socket.c cfilters.c conncache.c connect.c \
 	content_encoding.c cookie.c creds.c cshutdn.c curl_addrinfo.c \
-	curl_fnmatch.c curl_fopen.c curl_get_line.c curl_gethostname.c \
-	curl_gssapi.c curl_memrchr.c curl_range.c curl_refcount.c \
-	curl_sasl.c curl_sha512_256.c curl_share.c curl_sspi.c \
-	curl_threads.c curl_trc.c cw-out.c cw-pause.c dict.c dynhds.c \
-	easy.c easygetopt.c easyoptions.c escape.c fake_addrinfo.c \
-	file.c fileinfo.c formdata.c frzn_strs.c ftp.c ftplistparser.c \
+	curl_endian.c curl_fnmatch.c curl_fopen.c curl_get_line.c \
+	curl_gethostname.c curl_gssapi.c curl_memrchr.c \
+	curl_ntlm_core.c curl_range.c curl_refcount.c curl_sasl.c \
+	curl_sha512_256.c curl_share.c curl_sspi.c curl_threads.c \
+	curl_trc.c cw-out.c cw-pause.c dict.c dynhds.c easy.c \
+	easygetopt.c easyoptions.c escape.c fake_addrinfo.c file.c \
+	fileinfo.c formdata.c frzn_strs.c ftp.c ftplistparser.c \
 	getenv.c getinfo.c gopher.c hash.c headers.c hmac.c hsts.c \
 	http.c http1.c http2.c http_aws_sigv4.c http_httpsig.c \
 	curl_ed25519.c http_chunks.c http_digest.c http_negotiate.c \
-	http_proxy.c idn.c if2ip.c imap.c ldap.c llist.c macos.c md5.c \
-	memdebug.c mime.c mprintf.c mqtt.c multi.c multi_ev.c \
+	http_proxy.c idn.c if2ip.c imap.c ldap.c llist.c macos.c md4.c \
+	md5.c memdebug.c mime.c mprintf.c mqtt.c multi.c multi_ev.c \
 	multi_ntfy.c netrc.c ngh2_shim.c openldap.c parsedate.c peer.c \
 	pingpong.c pop3.c progress.c protocol.c proxy.c psl.c \
 	ptrarray.c rand.c ratelimit.c request.c rtsp.c select.c \
-	sendf.c setopt.c sha256.c slist.c smtp.c socketpair.c socks.c \
-	socks_gssapi.c socks_sspi.c splay.c strcase.c strequal.c \
-	strerror.c telnet.c tftp.c thrdpool.c thrdqueue.c transfer.c \
-	u8_strset.c u32_ptrset.c uint-bset.c uint-spbset.c \
+	sendf.c setopt.c sha256.c slist.c smb.c smtp.c socketpair.c \
+	socks.c socks_gssapi.c socks_sspi.c splay.c strcase.c \
+	strequal.c strerror.c telnet.c tftp.c thrdpool.c thrdqueue.c \
+	transfer.c u8_strset.c u32_ptrset.c uint-bset.c uint-spbset.c \
 	uint-table.c url.c urlapi.c version.c ws.c vauth/cleartext.c \
 	vauth/cram.c vauth/digest.c vauth/digest_sspi.c vauth/gsasl.c \
 	vauth/krb5_gssapi.c vauth/krb5_sspi.c vauth/oauth2.c \
@@ -470,39 +472,39 @@ am__libcurlu_la_SOURCES_DIST = altsvc.c amigaos.c api.c bufq.c \
 	cf-h1-proxy.h cf-h2-proxy.h cf-haproxy.h cf-https-connect.h \
 	cf-ip-happy.h cf-recvbuf.h cf-setup.h cf-socket.h cfilters.h \
 	conncache.h cshutdn.h connect.h content_encoding.h cookie.h \
-	creds.h curl_addrinfo.h curl_ctype.h curl_fnmatch.h \
-	curl_fopen.h curl_get_line.h curl_gethostname.h curl_gssapi.h \
-	curl_hmac.h curl_ldap.h curl_md5.h curl_memrchr.h \
-	curl_printf.h curl_range.h curl_refcount.h curl_sasl.h \
-	curl_setup.h curl_sha256.h curl_sha512_256.h curl_share.h \
-	curl_sspi.h curl_threads.h curl_trc.h cw-out.h cw-pause.h \
-	dict.h dynhds.h easy_lock.h easyif.h easyoptions.h escape.h \
-	fake_addrinfo.h file.h fileinfo.h formdata.h frzn_strs.h ftp.h \
-	ftp-int.h ftplistparser.h functypes.h getinfo.h gopher.h \
-	hash.h headers.h hsts.h http.h http1.h http2.h \
-	http_aws_sigv4.h http_httpsig.h curl_ed25519.h http_chunks.h \
-	http_digest.h http_negotiate.h http_proxy.h idn.h if2ip.h \
-	imap.h llist.h macos.h mime.h mqtt.h multihandle.h multi_ev.h \
-	multi_ntfy.h multiif.h netrc.h ngh2_shim.h parsedate.h peer.h \
-	pingpong.h pop3.h progress.h protocol.h proxy.h psl.h \
-	ptrarray.h rand.h ratelimit.h request.h rtsp.h select.h \
-	sendf.h setopt.h setup-os400.h setup-vms.h setup-win32.h \
-	sigpipe.h slist.h smtp.h sockaddr.h socketpair.h socks.h \
-	splay.h strcase.h strerror.h telnet.h tftp.h thrdpool.h \
-	thrdqueue.h transfer.h u8_strset.h u32_ptrset.h uint-bset.h \
-	uint-spbset.h uint-table.h url.h urlapi-int.h urldata.h ws.h \
-	vauth/digest.h vauth/vauth.h vdns/asyn.h vdns/cf-dns.h \
-	vdns/dnscache.h vdns/doh.h vdns/hostip.h vdns/httpsrr.h \
-	vtls/apple.h vtls/cipher_suite.h vtls/gtls.h vtls/hostcheck.h \
-	vtls/keylog.h vtls/mbedtls.h vtls/openssl.h vtls/rustls.h \
-	vtls/schannel.h vtls/schannel_int.h vtls/vtls.h \
-	vtls/vtls_config.h vtls/vtls_int.h vtls/vtls_scache.h \
-	vtls/vtls_spack.h vtls/wolfssl.h vtls/x509asn1.h \
-	vquic/capsule.h vquic/cf-capsule.h vquic/cf-ngtcp2.h \
-	vquic/cf-ngtcp2-cmn.h vquic/cf-ngtcp2-proxy.h \
-	vquic/cf-quiche.h vquic/ngtcp2_shim.h vquic/vquic.h \
-	vquic/vquic_int.h vquic/vquic-tls.h vssh/vssh.h vssh/ssh.h \
-	curlx/base64.h curlx/basename.h curlx/dynbuf.h \
+	creds.h curl_addrinfo.h curl_ctype.h curl_endian.h \
+	curl_fnmatch.h curl_fopen.h curl_get_line.h curl_gethostname.h \
+	curl_gssapi.h curl_hmac.h curl_ldap.h curl_md4.h curl_md5.h \
+	curl_memrchr.h curl_ntlm_core.h curl_printf.h curl_range.h \
+	curl_refcount.h curl_sasl.h curl_setup.h curl_sha256.h \
+	curl_sha512_256.h curl_share.h curl_sspi.h curl_threads.h \
+	curl_trc.h cw-out.h cw-pause.h dict.h dynhds.h easy_lock.h \
+	easyif.h easyoptions.h escape.h fake_addrinfo.h file.h \
+	fileinfo.h formdata.h frzn_strs.h ftp.h ftp-int.h \
+	ftplistparser.h functypes.h getinfo.h gopher.h hash.h \
+	headers.h hsts.h http.h http1.h http2.h http_aws_sigv4.h \
+	http_httpsig.h curl_ed25519.h http_chunks.h http_digest.h \
+	http_negotiate.h http_proxy.h idn.h if2ip.h imap.h llist.h \
+	macos.h mime.h mqtt.h multihandle.h multi_ev.h multi_ntfy.h \
+	multiif.h netrc.h ngh2_shim.h parsedate.h peer.h pingpong.h \
+	pop3.h progress.h protocol.h proxy.h psl.h ptrarray.h rand.h \
+	ratelimit.h request.h rtsp.h select.h sendf.h setopt.h \
+	setup-os400.h setup-vms.h setup-win32.h sigpipe.h slist.h \
+	smb.h smtp.h sockaddr.h socketpair.h socks.h splay.h strcase.h \
+	strerror.h telnet.h tftp.h thrdpool.h thrdqueue.h transfer.h \
+	u8_strset.h u32_ptrset.h uint-bset.h uint-spbset.h \
+	uint-table.h url.h urlapi-int.h urldata.h ws.h vauth/digest.h \
+	vauth/vauth.h vdns/asyn.h vdns/cf-dns.h vdns/dnscache.h \
+	vdns/doh.h vdns/hostip.h vdns/httpsrr.h vtls/apple.h \
+	vtls/cipher_suite.h vtls/gtls.h vtls/hostcheck.h vtls/keylog.h \
+	vtls/mbedtls.h vtls/openssl.h vtls/rustls.h vtls/schannel.h \
+	vtls/schannel_int.h vtls/vtls.h vtls/vtls_config.h \
+	vtls/vtls_int.h vtls/vtls_scache.h vtls/vtls_spack.h \
+	vtls/wolfssl.h vtls/x509asn1.h vquic/capsule.h \
+	vquic/cf-capsule.h vquic/cf-ngtcp2.h vquic/cf-ngtcp2-cmn.h \
+	vquic/cf-ngtcp2-proxy.h vquic/cf-quiche.h vquic/ngtcp2_shim.h \
+	vquic/vquic.h vquic/vquic_int.h vquic/vquic-tls.h vssh/vssh.h \
+	vssh/ssh.h curlx/base64.h curlx/basename.h curlx/dynbuf.h \
 	curlx/win32-fopen.h curlx/inet_ntop.h curlx/inet_pton.h \
 	curlx/multibyte.h curlx/nonblock.h curlx/snprintf.h \
 	curlx/strcopy.h curlx/strdup.h curlx/strerr.h curlx/strparse.h \
@@ -518,9 +520,10 @@ am__objects_14 = libcurlu_la-altsvc.lo libcurlu_la-amigaos.lo \
 	libcurlu_la-connect.lo libcurlu_la-content_encoding.lo \
 	libcurlu_la-cookie.lo libcurlu_la-creds.lo \
 	libcurlu_la-cshutdn.lo libcurlu_la-curl_addrinfo.lo \
-	libcurlu_la-curl_fnmatch.lo libcurlu_la-curl_fopen.lo \
-	libcurlu_la-curl_get_line.lo libcurlu_la-curl_gethostname.lo \
-	libcurlu_la-curl_gssapi.lo libcurlu_la-curl_memrchr.lo \
+	libcurlu_la-curl_endian.lo libcurlu_la-curl_fnmatch.lo \
+	libcurlu_la-curl_fopen.lo libcurlu_la-curl_get_line.lo \
+	libcurlu_la-curl_gethostname.lo libcurlu_la-curl_gssapi.lo \
+	libcurlu_la-curl_memrchr.lo libcurlu_la-curl_ntlm_core.lo \
 	libcurlu_la-curl_range.lo libcurlu_la-curl_refcount.lo \
 	libcurlu_la-curl_sasl.lo libcurlu_la-curl_sha512_256.lo \
 	libcurlu_la-curl_share.lo libcurlu_la-curl_sspi.lo \
@@ -541,8 +544,8 @@ am__objects_14 = libcurlu_la-altsvc.lo libcurlu_la-amigaos.lo \
 	libcurlu_la-http_digest.lo libcurlu_la-http_negotiate.lo \
 	libcurlu_la-http_proxy.lo libcurlu_la-idn.lo \
 	libcurlu_la-if2ip.lo libcurlu_la-imap.lo libcurlu_la-ldap.lo \
-	libcurlu_la-llist.lo libcurlu_la-macos.lo libcurlu_la-md5.lo \
-	libcurlu_la-memdebug.lo libcurlu_la-mime.lo \
+	libcurlu_la-llist.lo libcurlu_la-macos.lo libcurlu_la-md4.lo \
+	libcurlu_la-md5.lo libcurlu_la-memdebug.lo libcurlu_la-mime.lo \
 	libcurlu_la-mprintf.lo libcurlu_la-mqtt.lo \
 	libcurlu_la-multi.lo libcurlu_la-multi_ev.lo \
 	libcurlu_la-multi_ntfy.lo libcurlu_la-netrc.lo \
@@ -555,7 +558,7 @@ am__objects_14 = libcurlu_la-altsvc.lo libcurlu_la-amigaos.lo \
 	libcurlu_la-ratelimit.lo libcurlu_la-request.lo \
 	libcurlu_la-rtsp.lo libcurlu_la-select.lo libcurlu_la-sendf.lo \
 	libcurlu_la-setopt.lo libcurlu_la-sha256.lo \
-	libcurlu_la-slist.lo libcurlu_la-smtp.lo \
+	libcurlu_la-slist.lo libcurlu_la-smb.lo libcurlu_la-smtp.lo \
 	libcurlu_la-socketpair.lo libcurlu_la-socks.lo \
 	libcurlu_la-socks_gssapi.lo libcurlu_la-socks_sspi.lo \
 	libcurlu_la-splay.lo libcurlu_la-strcase.lo \
@@ -659,12 +662,14 @@ am__depfiles_remade = ./$(DEPDIR)/libcurl_la-altsvc.Plo \
 	./$(DEPDIR)/libcurl_la-cshutdn.Plo \
 	./$(DEPDIR)/libcurl_la-curl_addrinfo.Plo \
 	./$(DEPDIR)/libcurl_la-curl_ed25519.Plo \
+	./$(DEPDIR)/libcurl_la-curl_endian.Plo \
 	./$(DEPDIR)/libcurl_la-curl_fnmatch.Plo \
 	./$(DEPDIR)/libcurl_la-curl_fopen.Plo \
 	./$(DEPDIR)/libcurl_la-curl_get_line.Plo \
 	./$(DEPDIR)/libcurl_la-curl_gethostname.Plo \
 	./$(DEPDIR)/libcurl_la-curl_gssapi.Plo \
 	./$(DEPDIR)/libcurl_la-curl_memrchr.Plo \
+	./$(DEPDIR)/libcurl_la-curl_ntlm_core.Plo \
 	./$(DEPDIR)/libcurl_la-curl_range.Plo \
 	./$(DEPDIR)/libcurl_la-curl_refcount.Plo \
 	./$(DEPDIR)/libcurl_la-curl_sasl.Plo \
@@ -712,7 +717,7 @@ am__depfiles_remade = ./$(DEPDIR)/libcurl_la-altsvc.Plo \
 	./$(DEPDIR)/libcurl_la-libcurl_unity.Plo \
 	./$(DEPDIR)/libcurl_la-llist.Plo \
 	./$(DEPDIR)/libcurl_la-macos.Plo \
-	./$(DEPDIR)/libcurl_la-md5.Plo \
+	./$(DEPDIR)/libcurl_la-md4.Plo ./$(DEPDIR)/libcurl_la-md5.Plo \
 	./$(DEPDIR)/libcurl_la-memdebug.Plo \
 	./$(DEPDIR)/libcurl_la-mime.Plo \
 	./$(DEPDIR)/libcurl_la-mprintf.Plo \
@@ -741,7 +746,7 @@ am__depfiles_remade = ./$(DEPDIR)/libcurl_la-altsvc.Plo \
 	./$(DEPDIR)/libcurl_la-setopt.Plo \
 	./$(DEPDIR)/libcurl_la-sha256.Plo \
 	./$(DEPDIR)/libcurl_la-slist.Plo \
-	./$(DEPDIR)/libcurl_la-smtp.Plo \
+	./$(DEPDIR)/libcurl_la-smb.Plo ./$(DEPDIR)/libcurl_la-smtp.Plo \
 	./$(DEPDIR)/libcurl_la-socketpair.Plo \
 	./$(DEPDIR)/libcurl_la-socks.Plo \
 	./$(DEPDIR)/libcurl_la-socks_gssapi.Plo \
@@ -786,12 +791,14 @@ am__depfiles_remade = ./$(DEPDIR)/libcurl_la-altsvc.Plo \
 	./$(DEPDIR)/libcurlu_la-cshutdn.Plo \
 	./$(DEPDIR)/libcurlu_la-curl_addrinfo.Plo \
 	./$(DEPDIR)/libcurlu_la-curl_ed25519.Plo \
+	./$(DEPDIR)/libcurlu_la-curl_endian.Plo \
 	./$(DEPDIR)/libcurlu_la-curl_fnmatch.Plo \
 	./$(DEPDIR)/libcurlu_la-curl_fopen.Plo \
 	./$(DEPDIR)/libcurlu_la-curl_get_line.Plo \
 	./$(DEPDIR)/libcurlu_la-curl_gethostname.Plo \
 	./$(DEPDIR)/libcurlu_la-curl_gssapi.Plo \
 	./$(DEPDIR)/libcurlu_la-curl_memrchr.Plo \
+	./$(DEPDIR)/libcurlu_la-curl_ntlm_core.Plo \
 	./$(DEPDIR)/libcurlu_la-curl_range.Plo \
 	./$(DEPDIR)/libcurlu_la-curl_refcount.Plo \
 	./$(DEPDIR)/libcurlu_la-curl_sasl.Plo \
@@ -839,6 +846,7 @@ am__depfiles_remade = ./$(DEPDIR)/libcurl_la-altsvc.Plo \
 	./$(DEPDIR)/libcurlu_la-libcurl_unity.Plo \
 	./$(DEPDIR)/libcurlu_la-llist.Plo \
 	./$(DEPDIR)/libcurlu_la-macos.Plo \
+	./$(DEPDIR)/libcurlu_la-md4.Plo \
 	./$(DEPDIR)/libcurlu_la-md5.Plo \
 	./$(DEPDIR)/libcurlu_la-memdebug.Plo \
 	./$(DEPDIR)/libcurlu_la-mime.Plo \
@@ -868,6 +876,7 @@ am__depfiles_remade = ./$(DEPDIR)/libcurl_la-altsvc.Plo \
 	./$(DEPDIR)/libcurlu_la-setopt.Plo \
 	./$(DEPDIR)/libcurlu_la-sha256.Plo \
 	./$(DEPDIR)/libcurlu_la-slist.Plo \
+	./$(DEPDIR)/libcurlu_la-smb.Plo \
 	./$(DEPDIR)/libcurlu_la-smtp.Plo \
 	./$(DEPDIR)/libcurlu_la-socketpair.Plo \
 	./$(DEPDIR)/libcurlu_la-socks.Plo \
@@ -1445,12 +1454,14 @@ LIB_CFILES = \
   creds.c            \
   cshutdn.c          \
   curl_addrinfo.c    \
+  curl_endian.c      \
   curl_fnmatch.c     \
   curl_fopen.c       \
   curl_get_line.c    \
   curl_gethostname.c \
   curl_gssapi.c      \
   curl_memrchr.c     \
+  curl_ntlm_core.c   \
   curl_range.c       \
   curl_refcount.c    \
   curl_sasl.c        \
@@ -1497,6 +1508,7 @@ LIB_CFILES = \
   ldap.c             \
   llist.c            \
   macos.c            \
+  md4.c              \
   md5.c              \
   memdebug.c         \
   mime.c             \
@@ -1526,6 +1538,7 @@ LIB_CFILES = \
   setopt.c           \
   sha256.c           \
   slist.c            \
+  smb.c              \
   smtp.c             \
   socketpair.c       \
   socks.c            \
@@ -1574,6 +1587,7 @@ LIB_HFILES = \
   creds.h            \
   curl_addrinfo.h    \
   curl_ctype.h       \
+  curl_endian.h      \
   curl_fnmatch.h     \
   curl_fopen.h       \
   curl_get_line.h    \
@@ -1581,8 +1595,10 @@ LIB_HFILES = \
   curl_gssapi.h      \
   curl_hmac.h        \
   curl_ldap.h        \
+  curl_md4.h         \
   curl_md5.h         \
   curl_memrchr.h     \
+  curl_ntlm_core.h   \
   curl_printf.h      \
   curl_range.h       \
   curl_refcount.h    \
@@ -1660,6 +1676,7 @@ LIB_HFILES = \
   setup-win32.h      \
   sigpipe.h          \
   slist.h            \
+  smb.h              \
   smtp.h             \
   sockaddr.h         \
   socketpair.h       \
@@ -2214,12 +2231,14 @@ distclean-compile:
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurl_la-cshutdn.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurl_la-curl_addrinfo.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurl_la-curl_ed25519.Plo@am__quote@ # am--include-marker
+@AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurl_la-curl_endian.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurl_la-curl_fnmatch.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurl_la-curl_fopen.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurl_la-curl_get_line.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurl_la-curl_gethostname.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurl_la-curl_gssapi.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurl_la-curl_memrchr.Plo@am__quote@ # am--include-marker
+@AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurl_la-curl_ntlm_core.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurl_la-curl_range.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurl_la-curl_refcount.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurl_la-curl_sasl.Plo@am__quote@ # am--include-marker
@@ -2267,6 +2286,7 @@ distclean-compile:
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurl_la-libcurl_unity.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurl_la-llist.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurl_la-macos.Plo@am__quote@ # am--include-marker
+@AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurl_la-md4.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurl_la-md5.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurl_la-memdebug.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurl_la-mime.Plo@am__quote@ # am--include-marker
@@ -2296,6 +2316,7 @@ distclean-compile:
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurl_la-setopt.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurl_la-sha256.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurl_la-slist.Plo@am__quote@ # am--include-marker
+@AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurl_la-smb.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurl_la-smtp.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurl_la-socketpair.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurl_la-socks.Plo@am__quote@ # am--include-marker
@@ -2341,12 +2362,14 @@ distclean-compile:
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurlu_la-cshutdn.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurlu_la-curl_addrinfo.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurlu_la-curl_ed25519.Plo@am__quote@ # am--include-marker
+@AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurlu_la-curl_endian.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurlu_la-curl_fnmatch.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurlu_la-curl_fopen.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurlu_la-curl_get_line.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurlu_la-curl_gethostname.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurlu_la-curl_gssapi.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurlu_la-curl_memrchr.Plo@am__quote@ # am--include-marker
+@AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurlu_la-curl_ntlm_core.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurlu_la-curl_range.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurlu_la-curl_refcount.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurlu_la-curl_sasl.Plo@am__quote@ # am--include-marker
@@ -2394,6 +2417,7 @@ distclean-compile:
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurlu_la-libcurl_unity.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurlu_la-llist.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurlu_la-macos.Plo@am__quote@ # am--include-marker
+@AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurlu_la-md4.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurlu_la-md5.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurlu_la-memdebug.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurlu_la-mime.Plo@am__quote@ # am--include-marker
@@ -2423,6 +2447,7 @@ distclean-compile:
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurlu_la-setopt.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurlu_la-sha256.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurlu_la-slist.Plo@am__quote@ # am--include-marker
+@AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurlu_la-smb.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurlu_la-smtp.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurlu_la-socketpair.Plo@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/libcurlu_la-socks.Plo@am__quote@ # am--include-marker
@@ -2760,6 +2785,13 @@ libcurl_la-curl_addrinfo.lo: curl_addrinfo.c
 @AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
 @am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(libcurl_la_CPPFLAGS) $(CPPFLAGS) $(libcurl_la_CFLAGS) $(CFLAGS) -c -o libcurl_la-curl_addrinfo.lo `test -f 'curl_addrinfo.c' || echo '$(srcdir)/'`curl_addrinfo.c
 
+libcurl_la-curl_endian.lo: curl_endian.c
+@am__fastdepCC_TRUE@	$(AM_V_CC)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(libcurl_la_CPPFLAGS) $(CPPFLAGS) $(libcurl_la_CFLAGS) $(CFLAGS) -MT libcurl_la-curl_endian.lo -MD -MP -MF $(DEPDIR)/libcurl_la-curl_endian.Tpo -c -o libcurl_la-curl_endian.lo `test -f 'curl_endian.c' || echo '$(srcdir)/'`curl_endian.c
+@am__fastdepCC_TRUE@	$(AM_V_at)$(am__mv) $(DEPDIR)/libcurl_la-curl_endian.Tpo $(DEPDIR)/libcurl_la-curl_endian.Plo
+@AMDEP_TRUE@@am__fastdepCC_FALSE@	$(AM_V_CC)source='curl_endian.c' object='libcurl_la-curl_endian.lo' libtool=yes @AMDEPBACKSLASH@
+@AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
+@am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(libcurl_la_CPPFLAGS) $(CPPFLAGS) $(libcurl_la_CFLAGS) $(CFLAGS) -c -o libcurl_la-curl_endian.lo `test -f 'curl_endian.c' || echo '$(srcdir)/'`curl_endian.c
+
 libcurl_la-curl_fnmatch.lo: curl_fnmatch.c
 @am__fastdepCC_TRUE@	$(AM_V_CC)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(libcurl_la_CPPFLAGS) $(CPPFLAGS) $(libcurl_la_CFLAGS) $(CFLAGS) -MT libcurl_la-curl_fnmatch.lo -MD -MP -MF $(DEPDIR)/libcurl_la-curl_fnmatch.Tpo -c -o libcurl_la-curl_fnmatch.lo `test -f 'curl_fnmatch.c' || echo '$(srcdir)/'`curl_fnmatch.c
 @am__fastdepCC_TRUE@	$(AM_V_at)$(am__mv) $(DEPDIR)/libcurl_la-curl_fnmatch.Tpo $(DEPDIR)/libcurl_la-curl_fnmatch.Plo
@@ -2801,6 +2833,13 @@ libcurl_la-curl_memrchr.lo: curl_memrchr.c
 @AMDEP_TRUE@@am__fastdepCC_FALSE@	$(AM_V_CC)source='curl_memrchr.c' object='libcurl_la-curl_memrchr.lo' libtool=yes @AMDEPBACKSLASH@
 @AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
 @am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(libcurl_la_CPPFLAGS) $(CPPFLAGS) $(libcurl_la_CFLAGS) $(CFLAGS) -c -o libcurl_la-curl_memrchr.lo `test -f 'curl_memrchr.c' || echo '$(srcdir)/'`curl_memrchr.c
+
+libcurl_la-curl_ntlm_core.lo: curl_ntlm_core.c
+@am__fastdepCC_TRUE@	$(AM_V_CC)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(libcurl_la_CPPFLAGS) $(CPPFLAGS) $(libcurl_la_CFLAGS) $(CFLAGS) -MT libcurl_la-curl_ntlm_core.lo -MD -MP -MF $(DEPDIR)/libcurl_la-curl_ntlm_core.Tpo -c -o libcurl_la-curl_ntlm_core.lo `test -f 'curl_ntlm_core.c' || echo '$(srcdir)/'`curl_ntlm_core.c
+@am__fastdepCC_TRUE@	$(AM_V_at)$(am__mv) $(DEPDIR)/libcurl_la-curl_ntlm_core.Tpo $(DEPDIR)/libcurl_la-curl_ntlm_core.Plo
+@AMDEP_TRUE@@am__fastdepCC_FALSE@	$(AM_V_CC)source='curl_ntlm_core.c' object='libcurl_la-curl_ntlm_core.lo' libtool=yes @AMDEPBACKSLASH@
+@AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
+@am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(libcurl_la_CPPFLAGS) $(CPPFLAGS) $(libcurl_la_CFLAGS) $(CFLAGS) -c -o libcurl_la-curl_ntlm_core.lo `test -f 'curl_ntlm_core.c' || echo '$(srcdir)/'`curl_ntlm_core.c
 
 libcurl_la-curl_range.lo: curl_range.c
 @am__fastdepCC_TRUE@	$(AM_V_CC)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(libcurl_la_CPPFLAGS) $(CPPFLAGS) $(libcurl_la_CFLAGS) $(CFLAGS) -MT libcurl_la-curl_range.lo -MD -MP -MF $(DEPDIR)/libcurl_la-curl_range.Tpo -c -o libcurl_la-curl_range.lo `test -f 'curl_range.c' || echo '$(srcdir)/'`curl_range.c
@@ -3124,6 +3163,13 @@ libcurl_la-macos.lo: macos.c
 @AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
 @am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(libcurl_la_CPPFLAGS) $(CPPFLAGS) $(libcurl_la_CFLAGS) $(CFLAGS) -c -o libcurl_la-macos.lo `test -f 'macos.c' || echo '$(srcdir)/'`macos.c
 
+libcurl_la-md4.lo: md4.c
+@am__fastdepCC_TRUE@	$(AM_V_CC)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(libcurl_la_CPPFLAGS) $(CPPFLAGS) $(libcurl_la_CFLAGS) $(CFLAGS) -MT libcurl_la-md4.lo -MD -MP -MF $(DEPDIR)/libcurl_la-md4.Tpo -c -o libcurl_la-md4.lo `test -f 'md4.c' || echo '$(srcdir)/'`md4.c
+@am__fastdepCC_TRUE@	$(AM_V_at)$(am__mv) $(DEPDIR)/libcurl_la-md4.Tpo $(DEPDIR)/libcurl_la-md4.Plo
+@AMDEP_TRUE@@am__fastdepCC_FALSE@	$(AM_V_CC)source='md4.c' object='libcurl_la-md4.lo' libtool=yes @AMDEPBACKSLASH@
+@AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
+@am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(libcurl_la_CPPFLAGS) $(CPPFLAGS) $(libcurl_la_CFLAGS) $(CFLAGS) -c -o libcurl_la-md4.lo `test -f 'md4.c' || echo '$(srcdir)/'`md4.c
+
 libcurl_la-md5.lo: md5.c
 @am__fastdepCC_TRUE@	$(AM_V_CC)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(libcurl_la_CPPFLAGS) $(CPPFLAGS) $(libcurl_la_CFLAGS) $(CFLAGS) -MT libcurl_la-md5.lo -MD -MP -MF $(DEPDIR)/libcurl_la-md5.Tpo -c -o libcurl_la-md5.lo `test -f 'md5.c' || echo '$(srcdir)/'`md5.c
 @am__fastdepCC_TRUE@	$(AM_V_at)$(am__mv) $(DEPDIR)/libcurl_la-md5.Tpo $(DEPDIR)/libcurl_la-md5.Plo
@@ -3326,6 +3372,13 @@ libcurl_la-slist.lo: slist.c
 @AMDEP_TRUE@@am__fastdepCC_FALSE@	$(AM_V_CC)source='slist.c' object='libcurl_la-slist.lo' libtool=yes @AMDEPBACKSLASH@
 @AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
 @am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(libcurl_la_CPPFLAGS) $(CPPFLAGS) $(libcurl_la_CFLAGS) $(CFLAGS) -c -o libcurl_la-slist.lo `test -f 'slist.c' || echo '$(srcdir)/'`slist.c
+
+libcurl_la-smb.lo: smb.c
+@am__fastdepCC_TRUE@	$(AM_V_CC)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(libcurl_la_CPPFLAGS) $(CPPFLAGS) $(libcurl_la_CFLAGS) $(CFLAGS) -MT libcurl_la-smb.lo -MD -MP -MF $(DEPDIR)/libcurl_la-smb.Tpo -c -o libcurl_la-smb.lo `test -f 'smb.c' || echo '$(srcdir)/'`smb.c
+@am__fastdepCC_TRUE@	$(AM_V_at)$(am__mv) $(DEPDIR)/libcurl_la-smb.Tpo $(DEPDIR)/libcurl_la-smb.Plo
+@AMDEP_TRUE@@am__fastdepCC_FALSE@	$(AM_V_CC)source='smb.c' object='libcurl_la-smb.lo' libtool=yes @AMDEPBACKSLASH@
+@AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
+@am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(libcurl_la_CPPFLAGS) $(CPPFLAGS) $(libcurl_la_CFLAGS) $(CFLAGS) -c -o libcurl_la-smb.lo `test -f 'smb.c' || echo '$(srcdir)/'`smb.c
 
 libcurl_la-smtp.lo: smtp.c
 @am__fastdepCC_TRUE@	$(AM_V_CC)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(libcurl_la_CPPFLAGS) $(CPPFLAGS) $(libcurl_la_CFLAGS) $(CFLAGS) -MT libcurl_la-smtp.lo -MD -MP -MF $(DEPDIR)/libcurl_la-smtp.Tpo -c -o libcurl_la-smtp.lo `test -f 'smtp.c' || echo '$(srcdir)/'`smtp.c
@@ -4125,6 +4178,13 @@ libcurlu_la-curl_addrinfo.lo: curl_addrinfo.c
 @AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
 @am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(libcurlu_la_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -c -o libcurlu_la-curl_addrinfo.lo `test -f 'curl_addrinfo.c' || echo '$(srcdir)/'`curl_addrinfo.c
 
+libcurlu_la-curl_endian.lo: curl_endian.c
+@am__fastdepCC_TRUE@	$(AM_V_CC)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(libcurlu_la_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -MT libcurlu_la-curl_endian.lo -MD -MP -MF $(DEPDIR)/libcurlu_la-curl_endian.Tpo -c -o libcurlu_la-curl_endian.lo `test -f 'curl_endian.c' || echo '$(srcdir)/'`curl_endian.c
+@am__fastdepCC_TRUE@	$(AM_V_at)$(am__mv) $(DEPDIR)/libcurlu_la-curl_endian.Tpo $(DEPDIR)/libcurlu_la-curl_endian.Plo
+@AMDEP_TRUE@@am__fastdepCC_FALSE@	$(AM_V_CC)source='curl_endian.c' object='libcurlu_la-curl_endian.lo' libtool=yes @AMDEPBACKSLASH@
+@AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
+@am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(libcurlu_la_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -c -o libcurlu_la-curl_endian.lo `test -f 'curl_endian.c' || echo '$(srcdir)/'`curl_endian.c
+
 libcurlu_la-curl_fnmatch.lo: curl_fnmatch.c
 @am__fastdepCC_TRUE@	$(AM_V_CC)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(libcurlu_la_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -MT libcurlu_la-curl_fnmatch.lo -MD -MP -MF $(DEPDIR)/libcurlu_la-curl_fnmatch.Tpo -c -o libcurlu_la-curl_fnmatch.lo `test -f 'curl_fnmatch.c' || echo '$(srcdir)/'`curl_fnmatch.c
 @am__fastdepCC_TRUE@	$(AM_V_at)$(am__mv) $(DEPDIR)/libcurlu_la-curl_fnmatch.Tpo $(DEPDIR)/libcurlu_la-curl_fnmatch.Plo
@@ -4166,6 +4226,13 @@ libcurlu_la-curl_memrchr.lo: curl_memrchr.c
 @AMDEP_TRUE@@am__fastdepCC_FALSE@	$(AM_V_CC)source='curl_memrchr.c' object='libcurlu_la-curl_memrchr.lo' libtool=yes @AMDEPBACKSLASH@
 @AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
 @am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(libcurlu_la_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -c -o libcurlu_la-curl_memrchr.lo `test -f 'curl_memrchr.c' || echo '$(srcdir)/'`curl_memrchr.c
+
+libcurlu_la-curl_ntlm_core.lo: curl_ntlm_core.c
+@am__fastdepCC_TRUE@	$(AM_V_CC)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(libcurlu_la_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -MT libcurlu_la-curl_ntlm_core.lo -MD -MP -MF $(DEPDIR)/libcurlu_la-curl_ntlm_core.Tpo -c -o libcurlu_la-curl_ntlm_core.lo `test -f 'curl_ntlm_core.c' || echo '$(srcdir)/'`curl_ntlm_core.c
+@am__fastdepCC_TRUE@	$(AM_V_at)$(am__mv) $(DEPDIR)/libcurlu_la-curl_ntlm_core.Tpo $(DEPDIR)/libcurlu_la-curl_ntlm_core.Plo
+@AMDEP_TRUE@@am__fastdepCC_FALSE@	$(AM_V_CC)source='curl_ntlm_core.c' object='libcurlu_la-curl_ntlm_core.lo' libtool=yes @AMDEPBACKSLASH@
+@AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
+@am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(libcurlu_la_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -c -o libcurlu_la-curl_ntlm_core.lo `test -f 'curl_ntlm_core.c' || echo '$(srcdir)/'`curl_ntlm_core.c
 
 libcurlu_la-curl_range.lo: curl_range.c
 @am__fastdepCC_TRUE@	$(AM_V_CC)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(libcurlu_la_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -MT libcurlu_la-curl_range.lo -MD -MP -MF $(DEPDIR)/libcurlu_la-curl_range.Tpo -c -o libcurlu_la-curl_range.lo `test -f 'curl_range.c' || echo '$(srcdir)/'`curl_range.c
@@ -4489,6 +4556,13 @@ libcurlu_la-macos.lo: macos.c
 @AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
 @am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(libcurlu_la_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -c -o libcurlu_la-macos.lo `test -f 'macos.c' || echo '$(srcdir)/'`macos.c
 
+libcurlu_la-md4.lo: md4.c
+@am__fastdepCC_TRUE@	$(AM_V_CC)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(libcurlu_la_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -MT libcurlu_la-md4.lo -MD -MP -MF $(DEPDIR)/libcurlu_la-md4.Tpo -c -o libcurlu_la-md4.lo `test -f 'md4.c' || echo '$(srcdir)/'`md4.c
+@am__fastdepCC_TRUE@	$(AM_V_at)$(am__mv) $(DEPDIR)/libcurlu_la-md4.Tpo $(DEPDIR)/libcurlu_la-md4.Plo
+@AMDEP_TRUE@@am__fastdepCC_FALSE@	$(AM_V_CC)source='md4.c' object='libcurlu_la-md4.lo' libtool=yes @AMDEPBACKSLASH@
+@AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
+@am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(libcurlu_la_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -c -o libcurlu_la-md4.lo `test -f 'md4.c' || echo '$(srcdir)/'`md4.c
+
 libcurlu_la-md5.lo: md5.c
 @am__fastdepCC_TRUE@	$(AM_V_CC)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(libcurlu_la_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -MT libcurlu_la-md5.lo -MD -MP -MF $(DEPDIR)/libcurlu_la-md5.Tpo -c -o libcurlu_la-md5.lo `test -f 'md5.c' || echo '$(srcdir)/'`md5.c
 @am__fastdepCC_TRUE@	$(AM_V_at)$(am__mv) $(DEPDIR)/libcurlu_la-md5.Tpo $(DEPDIR)/libcurlu_la-md5.Plo
@@ -4691,6 +4765,13 @@ libcurlu_la-slist.lo: slist.c
 @AMDEP_TRUE@@am__fastdepCC_FALSE@	$(AM_V_CC)source='slist.c' object='libcurlu_la-slist.lo' libtool=yes @AMDEPBACKSLASH@
 @AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
 @am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(libcurlu_la_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -c -o libcurlu_la-slist.lo `test -f 'slist.c' || echo '$(srcdir)/'`slist.c
+
+libcurlu_la-smb.lo: smb.c
+@am__fastdepCC_TRUE@	$(AM_V_CC)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(libcurlu_la_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -MT libcurlu_la-smb.lo -MD -MP -MF $(DEPDIR)/libcurlu_la-smb.Tpo -c -o libcurlu_la-smb.lo `test -f 'smb.c' || echo '$(srcdir)/'`smb.c
+@am__fastdepCC_TRUE@	$(AM_V_at)$(am__mv) $(DEPDIR)/libcurlu_la-smb.Tpo $(DEPDIR)/libcurlu_la-smb.Plo
+@AMDEP_TRUE@@am__fastdepCC_FALSE@	$(AM_V_CC)source='smb.c' object='libcurlu_la-smb.lo' libtool=yes @AMDEPBACKSLASH@
+@AMDEP_TRUE@@am__fastdepCC_FALSE@	DEPDIR=$(DEPDIR) $(CCDEPMODE) $(depcomp) @AMDEPBACKSLASH@
+@am__fastdepCC_FALSE@	$(AM_V_CC@am__nodep@)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(libcurlu_la_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -c -o libcurlu_la-smb.lo `test -f 'smb.c' || echo '$(srcdir)/'`smb.c
 
 libcurlu_la-smtp.lo: smtp.c
 @am__fastdepCC_TRUE@	$(AM_V_CC)$(LIBTOOL) $(AM_V_lt) --tag=CC $(AM_LIBTOOLFLAGS) $(LIBTOOLFLAGS) --mode=compile $(CC) $(DEFS) $(DEFAULT_INCLUDES) $(INCLUDES) $(libcurlu_la_CPPFLAGS) $(CPPFLAGS) $(AM_CFLAGS) $(CFLAGS) -MT libcurlu_la-smtp.lo -MD -MP -MF $(DEPDIR)/libcurlu_la-smtp.Tpo -c -o libcurlu_la-smtp.lo `test -f 'smtp.c' || echo '$(srcdir)/'`smtp.c
@@ -5517,12 +5598,14 @@ distclean: distclean-am
 	-rm -f ./$(DEPDIR)/libcurl_la-cshutdn.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-curl_addrinfo.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-curl_ed25519.Plo
+	-rm -f ./$(DEPDIR)/libcurl_la-curl_endian.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-curl_fnmatch.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-curl_fopen.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-curl_get_line.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-curl_gethostname.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-curl_gssapi.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-curl_memrchr.Plo
+	-rm -f ./$(DEPDIR)/libcurl_la-curl_ntlm_core.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-curl_range.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-curl_refcount.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-curl_sasl.Plo
@@ -5570,6 +5653,7 @@ distclean: distclean-am
 	-rm -f ./$(DEPDIR)/libcurl_la-libcurl_unity.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-llist.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-macos.Plo
+	-rm -f ./$(DEPDIR)/libcurl_la-md4.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-md5.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-memdebug.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-mime.Plo
@@ -5599,6 +5683,7 @@ distclean: distclean-am
 	-rm -f ./$(DEPDIR)/libcurl_la-setopt.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-sha256.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-slist.Plo
+	-rm -f ./$(DEPDIR)/libcurl_la-smb.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-smtp.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-socketpair.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-socks.Plo
@@ -5644,12 +5729,14 @@ distclean: distclean-am
 	-rm -f ./$(DEPDIR)/libcurlu_la-cshutdn.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-curl_addrinfo.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-curl_ed25519.Plo
+	-rm -f ./$(DEPDIR)/libcurlu_la-curl_endian.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-curl_fnmatch.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-curl_fopen.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-curl_get_line.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-curl_gethostname.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-curl_gssapi.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-curl_memrchr.Plo
+	-rm -f ./$(DEPDIR)/libcurlu_la-curl_ntlm_core.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-curl_range.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-curl_refcount.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-curl_sasl.Plo
@@ -5697,6 +5784,7 @@ distclean: distclean-am
 	-rm -f ./$(DEPDIR)/libcurlu_la-libcurl_unity.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-llist.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-macos.Plo
+	-rm -f ./$(DEPDIR)/libcurlu_la-md4.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-md5.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-memdebug.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-mime.Plo
@@ -5726,6 +5814,7 @@ distclean: distclean-am
 	-rm -f ./$(DEPDIR)/libcurlu_la-setopt.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-sha256.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-slist.Plo
+	-rm -f ./$(DEPDIR)/libcurlu_la-smb.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-smtp.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-socketpair.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-socks.Plo
@@ -5952,12 +6041,14 @@ maintainer-clean: maintainer-clean-am
 	-rm -f ./$(DEPDIR)/libcurl_la-cshutdn.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-curl_addrinfo.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-curl_ed25519.Plo
+	-rm -f ./$(DEPDIR)/libcurl_la-curl_endian.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-curl_fnmatch.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-curl_fopen.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-curl_get_line.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-curl_gethostname.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-curl_gssapi.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-curl_memrchr.Plo
+	-rm -f ./$(DEPDIR)/libcurl_la-curl_ntlm_core.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-curl_range.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-curl_refcount.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-curl_sasl.Plo
@@ -6005,6 +6096,7 @@ maintainer-clean: maintainer-clean-am
 	-rm -f ./$(DEPDIR)/libcurl_la-libcurl_unity.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-llist.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-macos.Plo
+	-rm -f ./$(DEPDIR)/libcurl_la-md4.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-md5.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-memdebug.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-mime.Plo
@@ -6034,6 +6126,7 @@ maintainer-clean: maintainer-clean-am
 	-rm -f ./$(DEPDIR)/libcurl_la-setopt.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-sha256.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-slist.Plo
+	-rm -f ./$(DEPDIR)/libcurl_la-smb.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-smtp.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-socketpair.Plo
 	-rm -f ./$(DEPDIR)/libcurl_la-socks.Plo
@@ -6079,12 +6172,14 @@ maintainer-clean: maintainer-clean-am
 	-rm -f ./$(DEPDIR)/libcurlu_la-cshutdn.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-curl_addrinfo.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-curl_ed25519.Plo
+	-rm -f ./$(DEPDIR)/libcurlu_la-curl_endian.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-curl_fnmatch.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-curl_fopen.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-curl_get_line.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-curl_gethostname.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-curl_gssapi.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-curl_memrchr.Plo
+	-rm -f ./$(DEPDIR)/libcurlu_la-curl_ntlm_core.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-curl_range.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-curl_refcount.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-curl_sasl.Plo
@@ -6132,6 +6227,7 @@ maintainer-clean: maintainer-clean-am
 	-rm -f ./$(DEPDIR)/libcurlu_la-libcurl_unity.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-llist.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-macos.Plo
+	-rm -f ./$(DEPDIR)/libcurlu_la-md4.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-md5.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-memdebug.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-mime.Plo
@@ -6161,6 +6257,7 @@ maintainer-clean: maintainer-clean-am
 	-rm -f ./$(DEPDIR)/libcurlu_la-setopt.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-sha256.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-slist.Plo
+	-rm -f ./$(DEPDIR)/libcurlu_la-smb.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-smtp.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-socketpair.Plo
 	-rm -f ./$(DEPDIR)/libcurlu_la-socks.Plo

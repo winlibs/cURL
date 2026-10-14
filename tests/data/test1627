@@ -18,7 +18,7 @@ Curl_get_scheme unit test
 
 <verify>
 <stdout mode="text">
-543 invokes
+549 invokes
 </stdout>
 </verify>
 </testcase>
