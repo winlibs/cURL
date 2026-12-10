@@ -23,8 +23,8 @@
  ***************************************************************************/
 
 /* Unit tests for TLS session cache peer key discrimination on mTLS fields.
- * Verifies that Curl_ssl_peer_key_build() produces distinct keys when two
- * handles differ only on key, key_type or cert_type.  key_passwd is NOT
+ * Verifies that Curl_ssl_peer_key_build produces distinct keys when two
+ * handles differ only on key, key_type or cert_type. key_passwd is NOT
  * embedded in the peer key; it is compared separately at session lookup via
  * cf_ssl_scache_match_auth().
  */
@@ -46,6 +46,7 @@ static CURLcode test_unit3304(const char *arg)
   struct Curl_peer origin;
   struct ssl_peer peer;
   struct ssl_filter_config ssl;
+  struct Curl_scheme scheme;
   char *key1 = NULL;
   char *key2 = NULL;
   static char base_hostname[] = "example.com";
@@ -66,9 +67,13 @@ static CURLcode test_unit3304(const char *arg)
   static char cipher_list[]   = "DEFAULT";
   static char cipher_list13[] = "TLS_AES_128_GCM_SHA256";
 
+  memset(&scheme, 0, sizeof(scheme));
+  scheme.name = "https";
+
   memset(&origin, 0, sizeof(origin));
   origin.hostname = base_hostname;
   origin.port = 443;
+  origin.scheme = &scheme;
 
   memset(&peer, 0, sizeof(peer));
   peer.origin = &origin;
@@ -91,9 +96,23 @@ static CURLcode test_unit3304(const char *arg)
   fail_unless(key1 && key2 && !strcmp(key1, key2),
               "identical config should produce identical peer key");
   /* Keep legacy serialized keys separate from this key format. */
-  fail_unless(key1 && !strncmp(key1, "example.com:443:KEY-V2:",
-                               sizeof("example.com:443:KEY-V2:") - 1),
-              "peer key must carry the V2 format marker after the port");
+  fail_unless(key1 && !strncmp(key1, "https:example.com:443:KEY-V3:",
+                               sizeof("https:example.com:443:KEY-V3:") - 1),
+              "peer key must carry the V3 format marker after the port");
+  curlx_safefree(key1);
+  curlx_safefree(key2);
+
+  /* The effective native CA-store policy is not necessarily represented in
+   * ssl_options: a build can enable it by default. It must still separate
+   * sessions authenticated with native roots from file-only sessions. */
+  ssl.native_ca_store = TRUE;
+  fail_unless(!Curl_ssl_peer_key_make(&peer, &ssl, "test", &key1),
+              "peer key build failed");
+  ssl.native_ca_store = FALSE;
+  fail_unless(!Curl_ssl_peer_key_make(&peer, &ssl, "test", &key2),
+              "peer key build failed");
+  fail_unless(key1 && key2 && strcmp(key1, key2),
+              "native CA-store policy must affect the peer key");
   curlx_safefree(key1);
   curlx_safefree(key2);
 
