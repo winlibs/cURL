@@ -73,6 +73,8 @@ LIB_VAUTH_CFILES =      \
   vauth/gsasl.c         \
   vauth/krb5_gssapi.c   \
   vauth/krb5_sspi.c     \
+  vauth/ntlm.c          \
+  vauth/ntlm_sspi.c     \
   vauth/oauth2.c        \
   vauth/spnego_gssapi.c \
   vauth/spnego_sspi.c   \
@@ -240,6 +242,7 @@ LIB_CFILES =         \
   http_chunks.c      \
   http_digest.c      \
   http_negotiate.c   \
+  http_ntlm.c        \
   http_proxy.c       \
   idn.c              \
   if2ip.c            \
@@ -380,6 +383,7 @@ LIB_HFILES =         \
   http_chunks.h      \
   http_digest.h      \
   http_negotiate.h   \
+  http_ntlm.h        \
   http_proxy.h       \
   idn.h              \
   if2ip.h            \

@@ -1281,6 +1281,7 @@ enable_kerberos_auth
 enable_negotiate_auth
 enable_aws
 enable_httpsig
+enable_ntlm
 enable_unix_sockets
 enable_cookies
 enable_socketpair
@@ -2075,6 +2076,8 @@ Optional Features:
                           (experimental)
   --disable-httpsig       Disable HTTP Message Signatures support
                           (experimental) (default)
+  --enable-ntlm           Enable NTLM support
+  --disable-ntlm          Disable NTLM support
   --enable-unix-sockets   Enable Unix domain sockets
   --disable-unix-sockets  Disable Unix domain sockets
   --enable-cookies        Enable cookies support
@@ -30475,7 +30478,8 @@ fi
 
 case "x$SSL_DISABLED$OPENSSL_ENABLED$GNUTLS_ENABLED$MBEDTLS_ENABLED$WOLFSSL_ENABLED$SCHANNEL_ENABLED$RUSTLS_ENABLED" in
   x)
-    as_fn_error $? "TLS not detected. Use --with-openssl, --with-gnutls, --with-wolfssl, --with-mbedtls, --with-schannel, --with-amissl or --with-rustls to address this." "$LINENO" 5
+    as_fn_error $? "TLS not detected, cannot build with HTTPS, FTPS, NTLM and more.
+Use --with-openssl, --with-gnutls, --with-wolfssl, --with-mbedtls, --with-schannel, --with-amissl or --with-rustls to address this." "$LINENO" 5
     ;;
   x1)
         SSL_ENABLED="1"
@@ -48456,6 +48460,32 @@ printf "%s\n" "#define CURL_DISABLE_HTTPSIG 1" >>confdefs.h
 
 fi
 
+{ printf "%s\n" "$as_me:${as_lineno-$LINENO}: checking whether to support NTLM" >&5
+printf %s "checking whether to support NTLM... " >&6; }
+# Check whether --enable-ntlm was given.
+if test ${enable_ntlm+y}
+then :
+  enableval=$enable_ntlm;  case "$enableval" in
+  yes)
+    { printf "%s\n" "$as_me:${as_lineno-$LINENO}: result: yes" >&5
+printf "%s\n" "yes" >&6; }
+
+printf "%s\n" "#define CURL_ENABLE_NTLM 1" >>confdefs.h
+
+    CURL_ENABLE_NTLM=1
+    ;;
+  *)
+    { printf "%s\n" "$as_me:${as_lineno-$LINENO}: result: no" >&5
+printf "%s\n" "no" >&6; }
+    ;;
+  esac
+else $as_nop
+  { printf "%s\n" "$as_me:${as_lineno-$LINENO}: result: no" >&5
+printf "%s\n" "no" >&6; }
+
+fi
+
+
 { printf "%s\n" "$as_me:${as_lineno-$LINENO}: checking whether to enable Unix domain sockets" >&5
 printf %s "checking whether to enable Unix domain sockets... " >&6; }
 # Check whether --enable-unix-sockets was given.
@@ -49281,13 +49311,19 @@ fi
 
 use_curl_ntlm_core=no
 
-if test "$CURL_ENABLE_SMB" = "1"; then
+if test "$CURL_ENABLE_NTLM" = "1" || test "$CURL_ENABLE_SMB" = "1"; then
   if test "$HAVE_DES_ECB_ENCRYPT" = "1" ||
      test "$GNUTLS_ENABLED" = "1" ||
      test "$USE_WIN32_CRYPTO" = "1" ||
      test "$HAVE_WC_DES_ECBENCRYPT" = "1" ||
      test "$HAVE_MBEDTLS_DES_CRYPT_ECB" = "1"; then
     use_curl_ntlm_core=yes
+  fi
+
+  if test "$CURL_ENABLE_NTLM" = "1" &&
+     (test "$use_curl_ntlm_core" = "yes" ||
+      test "$USE_WINDOWS_SSPI" = "1"); then
+    SUPPORT_FEATURES="$SUPPORT_FEATURES NTLM"
   fi
 fi
 

@@ -513,11 +513,15 @@ TESTS_C = \
   lib542.c \
   lib543.c \
   lib544.c \
-  lib549.c \
+  lib547.c \
   lib551.c \
+  lib6590.c \
+  lib6694.c \
+  lib549.c \
   lib552.c \
   lib553.c \
   lib554.c \
+  lib555.c \
   lib556.c \
   lib557.c \
   lib558.c \
@@ -711,6 +715,7 @@ TESTS_C = \
   lib1989.c \
   lib1990.c \
   lib2023.c \
+  lib2032.c \
   lib2082.c \
   lib2095.c \
   lib2118.c \

@@ -167,9 +167,9 @@ $ if f$locate("@SUPPORT_FEATURES@", line_in) .lt line_in_len
 $ then
 $    if arch_name .eqs. "VAX"
 $    then
-$        write pco "supported_features=""SSL libz"""
+$        write pco "supported_features=""SSL libz NTLM"""
 $    else
-$        write pco "supported_features=""SSL IPv6 libz"""
+$        write pco "supported_features=""SSL IPv6 libz NTLM"""
 $    endif
 $    goto pc_file_loop
 $ endif

@@ -703,14 +703,18 @@
 #define USE_KERBEROS5
 #endif
 
-/* SMB authentication requires the shared NTLM cryptographic primitives. */
-#ifdef CURL_ENABLE_SMB
+/* Single point where USE_NTLM definition might be defined */
+#if defined(CURL_ENABLE_NTLM) || defined(CURL_ENABLE_SMB)
 #  if (defined(USE_OPENSSL) && defined(HAVE_DES_ECB_ENCRYPT)) ||   \
   defined(USE_GNUTLS) ||                                           \
   (defined(USE_MBEDTLS) && defined(HAVE_MBEDTLS_DES_CRYPT_ECB)) || \
   defined(USE_OS400CRYPTO) || defined(USE_WIN32_CRYPTO) ||         \
   (defined(USE_WOLFSSL) && defined(HAVE_WC_DES_ECBENCRYPT))
 #    define USE_CURL_NTLM_CORE
+#  endif
+#  if defined(CURL_ENABLE_NTLM) && \
+    (defined(USE_CURL_NTLM_CORE) || defined(USE_WINDOWS_SSPI))
+#    define USE_NTLM
 #  endif
 #endif
 

@@ -155,6 +155,9 @@
 /* disable WebSockets */
 #undef CURL_DISABLE_WEBSOCKETS
 
+/* enable NTLM support */
+#undef CURL_ENABLE_NTLM
+
 /* to enable SMB */
 #undef CURL_ENABLE_SMB
 

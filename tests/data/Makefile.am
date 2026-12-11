@@ -97,22 +97,31 @@ TESTCASES = \
   test64 \
   test65 \
   test66 \
+  test67 \
+  test68 \
+  test69 \
   test70 \
   test71 \
   test72 \
   test73 \
   test74 \
   test75 \
+  test76 \
   test77 \
   test78 \
   test79 \
   test80 \
+  test81 \
+  test82 \
   test83 \
   test84 \
   test85 \
   test86 \
   test87 \
   test88 \
+  test89 \
+  test90 \
+  test91 \
   test92 \
   test93 \
   test94 \
@@ -171,26 +180,33 @@ TESTCASES = \
   test147 \
   test148 \
   test149 \
+  test150 \
   test151 \
   test152 \
   test153 \
   test154 \
+  test155 \
   test156 \
   test157 \
   test158 \
+  test159 \
   test160 \
   test161 \
+  test162 \
   test163 \
   test164 \
   test165 \
   test166 \
   test167 \
   test168 \
+  test169 \
+  test170 \
   test171 \
   test172 \
   test173 \
   test174 \
   test175 \
+  test176 \
   test177 \
   test178 \
   test179 \
@@ -227,6 +243,7 @@ TESTCASES = \
   test210 \
   test211 \
   test212 \
+  test213 \
   test214 \
   test215 \
   test216 \
@@ -252,9 +269,11 @@ TESTCASES = \
   test236 \
   test237 \
   test238 \
+  test239 \
   test240 \
   test241 \
   test242 \
+  test243 \
   test244 \
   test245 \
   test246 \
@@ -276,7 +295,9 @@ TESTCASES = \
   test262 \
   test263 \
   test264 \
+  test265 \
   test266 \
+  test267 \
   test268 \
   test269 \
   test270 \
@@ -552,12 +573,15 @@ TESTCASES = \
   test544 \
   test545 \
   test546 \
+  test547 \
+  test548 \
   test549 \
   test550 \
   test551 \
   test552 \
   test553 \
   test554 \
+  test555 \
   test556 \
   test557 \
   test558 \
@@ -777,6 +801,7 @@ TESTCASES = \
   test772 \
   test773 \
   test774 \
+  test775 \
   test777 \
   test778 \
   test779 \
@@ -822,15 +847,19 @@ TESTCASES = \
   test819 \
   test820 \
   test821 \
+  test822 \
   test823 \
   test824 \
   test825 \
   test826 \
+  test827 \
   test828 \
   test829 \
   test830 \
+  test831 \
   test832 \
   test833 \
+  test834 \
   test835 \
   test836 \
   test837 \
@@ -864,15 +893,19 @@ TESTCASES = \
   test865 \
   test866 \
   test867 \
+  test868 \
   test869 \
   test870 \
   test871 \
   test872 \
+  test873 \
   test874 \
   test875 \
   test876 \
+  test877 \
   test878 \
   test879 \
+  test880 \
   test881 \
   test882 \
   test883 \
@@ -913,6 +946,7 @@ TESTCASES = \
   test918 \
   test919 \
   test920 \
+  test921 \
   test922 \
   test923 \
   test924 \
@@ -924,8 +958,10 @@ TESTCASES = \
   test930 \
   test931 \
   test932 \
+  test933 \
   test934 \
   test935 \
+  test936 \
   test937 \
   test938 \
   test939 \
@@ -997,6 +1033,7 @@ TESTCASES = \
   test1005 \
   test1006 \
   test1007 \
+  test1008 \
   test1009 \
   test1010 \
   test1011 \
@@ -1009,6 +1046,7 @@ TESTCASES = \
   test1018 \
   test1019 \
   test1020 \
+  test1021 \
   test1022 \
   test1023 \
   test1024 \
@@ -1084,8 +1122,10 @@ TESTCASES = \
   test1094 \
   test1095 \
   test1096 \
+  test1097 \
   test1098 \
   test1099 \
+  test1100 \
   test1101 \
   test1102 \
   test1103 \
@@ -1200,6 +1240,7 @@ TESTCASES = \
   test1212 \
   test1213 \
   test1214 \
+  test1215 \
   test1216 \
   test1217 \
   test1218 \
@@ -1402,6 +1443,8 @@ TESTCASES = \
   test1415 \
   test1416 \
   test1417 \
+  test1418 \
+  test1419 \
   test1420 \
   test1421 \
   test1422 \
@@ -1825,10 +1868,17 @@ TESTCASES = \
   test2013 \
   test2014 \
   test2015 \
+  \
   test2023 \
   test2024 \
+  test2025 \
   test2026 \
   test2027 \
+  test2028 \
+  test2029 \
+  test2030 \
+  test2031 \
+  test2032 \
   test2033 \
   test2034 \
   test2035 \
@@ -2146,6 +2196,7 @@ TESTCASES = \
   test3500 \
   test3555 \
   test3595 \
+  test3990 \
   test3596 \
   test3598 \
   test3611 \
@@ -2155,7 +2206,6 @@ TESTCASES = \
   test3774 \
   test3903 \
   test3980 \
-  test3990 \
   test7990 \
   test3991 \
   test4000 \
@@ -2178,6 +2228,9 @@ TESTCASES = \
   test4998 \
   test4999 \
   test5000 \
+  test6209 \
+  test6590 \
+  test6694 \
   test5001 \
   test5002 \
   test5003 \
